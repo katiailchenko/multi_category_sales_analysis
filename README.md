@@ -1,4 +1,4 @@
-## Multi-category sales analysis
+# Multi-category sales analysis
 
 Analysis of international sales data with Python and pandas: data cleaning, sales by category, region, sales channel and time, and business recommendations.
 
